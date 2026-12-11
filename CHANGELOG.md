@@ -1,3 +1,9 @@
+## [2.5.0]
+
+### Chore
+
+- Declare Meta Box in the `Requires Plugins` plugin header
+
 ## [2.4.0]
 
 ### Feat
