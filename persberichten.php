@@ -6,6 +6,7 @@
  * Description:       Press releases are a variation on OpenPub items. A press release can be added to a laposta campaign based on the connected taxonomy. This only happens when the press release is saved for the first time.
  * Version:           2.4.0
  * Requires PHP:      7.4
+ * Requires Plugins:  meta-box
  * Author:            Yard | Digital Agency
  * Author URI:        https://www.yard.nl/
  * License:           GPL-3.0

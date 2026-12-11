@@ -2,6 +2,12 @@
 
 This README documents whatever steps are necessary to get this plugin up and running.
 
+## Requirements
+
+The following plugins must be installed and active:
+
+-   [Meta Box](https://wordpress.org/plugins/meta-box/)
+
 ## How do I get set up
 
 -   Unzip and/or move all files to the /wp-content/plugins/persberichten directory
